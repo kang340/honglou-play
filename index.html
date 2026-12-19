@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#1b312e">
+  <title>大观园 · 梦入红楼</title>
+  <link rel="icon" type="image/svg+xml" href="park/seal.svg">
+  <style>
+    :root{color-scheme:dark;background:#152824}
+    html,body,main,canvas{display:block;margin:0;width:100%;height:100%;overflow:hidden}
+    body{color:#ede9d4;font-family:"Source Han Serif SC","Noto Serif CJK SC",STSong,SimSun,serif}
+    main{position:relative}
+    #gate{position:absolute;z-index:50;inset:0;display:grid;place-items:center;isolation:isolate;background:radial-gradient(ellipse 85% 113% at 50% 47%,#314943,#192e2b 63%,#101f1e 100%);opacity:1;transition:opacity .52s}
+    #gate.leaving{opacity:0;pointer-events:none}
+    #gate article{text-align:center;max-width:min(32rem,78vw)}
+    #gate .motto{font-size:clamp(13px,1.35vw,16px);color:#d1c399;letter-spacing:.54em;text-indent:.54em}
+    #gate h1{font-size:clamp(48px,8vw,94px);font-weight:400;letter-spacing:.28em;text-indent:.28em;margin:.25em auto .48em;line-height:1.22}
+    #gate .panel{position:relative}
+    #gate .panel svg{display:block;margin:auto;width:min(380px,73vw);height:78px}
+    #gate .line{margin:1.2rem auto .9rem;width:min(245px,58vw);height:1px;background:#8d9a894b}
+    #gate #stroke{width:1%;height:1px;background:#d9ca9e;transition:width .45s}
+    #gate #notice{font:13px/1.75 system-ui,"Microsoft YaHei",sans-serif;color:#b4c2b5;letter-spacing:.14em;min-height:2.1em}
+    #gate #rescue{color:#e6ddc4;line-height:1.95;font-size:15px}
+    #gate a{color:#efd099}
+    @media(prefers-reduced-motion:reduce){#gate,#gate #stroke{transition:none}}
+  </style>
+</head>
+<body>
+<main>
+  <canvas aria-label="大观园三维漫游"></canvas>
+  <div id="gate" role="status">
+    <article>
+      <div class="motto">梦入红楼</div>
+      <h1>大观园</h1>
+      <div class="panel">
+        <svg viewBox="0 0 380 78" fill="none" stroke="#c7b994" stroke-width="1" stroke-linecap="round" aria-hidden="true">
+          <circle cx="189" cy="41" r="34" stroke-opacity=".55"/>
+          <path d="M10 67h96m4 0h12m136 0h12m4 0h96m-282 5h204m-174-5h144M131 67V49m9 18V50m100 17V50m9 17V49m-80 17V51h42v15M176 66V54h28v12M190 54v13m-55-16h110m-87-25h64m-68-4 3 6h66l3-6m-71 6q-10 15-43 12l14 8h128l14-8q-33 3-43-12m-101 15h132m-114-3q13-6 17-12m79 12q-13-6-17-12m-45 0-5 12m33-12 5 12"/>
+          <path stroke-opacity=".44" d="M30 59q25-12 45-6t52-2m126 0q20 9 41 4t56 6m-215-5h33m44 0h33m-110 5h33m44 0h33"/>
+        </svg>
+      </div>
+      <div class="line"><div id="stroke"></div></div>
+      <div id="notice">启封园图</div>
+      <div id="rescue" hidden>请确认首页与 park 文件夹在同一位置，并使用支持 WebGL 2 的新版浏览器。<br><a href="">重新入园</a></div>
+      <noscript>请开启浏览器 JavaScript 后再进入。</noscript>
+    </article>
+  </div>
+</main>
+<script>
+  function gardenLoadError(){document.getElementById('notice').textContent='未能读取本地园图';document.getElementById('rescue').hidden=false}
+</script>
+<script src="park/catalog.js" onerror="gardenLoadError()"></script>
+<script src="park/main.js" onerror="gardenLoadError()"></script>
+</body>
+</html>

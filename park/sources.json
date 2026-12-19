@@ -1,0 +1,227 @@
+{
+  "fine_grained_wood": {
+    "source": "https://polyhaven.com/a/fine_grained_wood",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "dark_wood": {
+    "source": "https://polyhaven.com/a/dark_wood",
+    "license": "CC0-1.0",
+    "authors": {
+      "Dario Barresi": "Baking",
+      "Dimitrios Savva": "Photography",
+      "Rico Cilliers": "Tiling"
+    }
+  },
+  "grey_plaster_02": {
+    "source": "https://polyhaven.com/a/grey_plaster_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "rock_01": {
+    "source": "https://polyhaven.com/a/rock_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "white_plaster_02": {
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "brick_wall_08": {
+    "source": "https://polyhaven.com/a/brick_wall_08",
+    "license": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  "grey_stone_path": {
+    "source": "https://polyhaven.com/a/grey_stone_path",
+    "license": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  "ground_grey": {
+    "source": "https://polyhaven.com/a/ground_grey",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "patterned_cobblestone_02": {
+    "source": "https://polyhaven.com/a/patterned_cobblestone_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "gravel_ground_01": {
+    "source": "https://polyhaven.com/a/gravel_ground_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "forest_ground_04": {
+    "source": "https://polyhaven.com/a/forest_ground_04",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "Photography, Processing",
+      "Rico Cilliers": "Minor adjustment"
+    }
+  },
+  "grass_ground": {
+    "source": "https://polyhaven.com/a/grass_ground",
+    "license": "CC0-1.0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    }
+  },
+  "river_small_rocks": {
+    "source": "https://polyhaven.com/a/river_small_rocks",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "Photography, Processing",
+      "Rico Cilliers": "Minor adjustment"
+    }
+  },
+  "mossy_rock": {
+    "source": "https://polyhaven.com/a/mossy_rock",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "rock_08": {
+    "source": "https://polyhaven.com/a/rock_08",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rob Tuytel": "All"
+    }
+  },
+  "marble_rock_02": {
+    "source": "https://polyhaven.com/a/marble_rock_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  "lichen_rock": {
+    "source": "https://polyhaven.com/a/lichen_rock",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rico Cilliers": "All"
+    }
+  },
+  "japanese_stone_wall": {
+    "source": "https://polyhaven.com/a/japanese_stone_wall",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rico Cilliers": "Tiling",
+      "Charlotte Baglioni": "Photography",
+      "Dario Barresi": "Processing"
+    }
+  },
+  "rosewood_veneer_02": {
+    "source": "https://polyhaven.com/a/rosewood_veneer_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Jenelle van Heerden": "All"
+    }
+  },
+  "clay_plaster": {
+    "source": "https://polyhaven.com/a/clay_plaster",
+    "license": "CC0-1.0",
+    "authors": {
+      "Amal Kumar": "All"
+    }
+  },
+  "bark_willow_02": {
+    "source": "https://polyhaven.com/a/bark_willow_02",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni"
+  },
+  "pine_bark": {
+    "source": "https://polyhaven.com/a/pine_bark",
+    "license": "CC0-1.0",
+    "author": "Dimitrios Savva"
+  },
+  "sakura_bark": {
+    "source": "https://polyhaven.com/a/sakura_bark",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni"
+  },
+  "chinese_hackberry_bark": {
+    "source": "https://polyhaven.com/a/chinese_hackberry_bark",
+    "license": "CC0-1.0",
+    "author": "Charlotte Baglioni"
+  },
+  "rock_moss_set_01": {
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Kless Gyzen": "All"
+    }
+  },
+  "rock_moss_set_02": {
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "license": "CC0-1.0",
+    "authors": {
+      "Kless Gyzen": "All"
+    }
+  },
+  "boulder_01": {
+    "source": "https://polyhaven.com/a/boulder_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Rico Cilliers": "All"
+    }
+  },
+  "namaqualand_stones_01": {
+    "source": "https://polyhaven.com/a/namaqualand_stones_01",
+    "license": "CC0-1.0",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jenelle van Heerden": "modeling"
+    }
+  },
+  "kloofendal_28d_misty_puresky": {
+    "source": "https://polyhaven.com/a/kloofendal_28d_misty_puresky",
+    "license": "CC0-1.0",
+    "authors": {
+      "Greg Zaal": "Processing",
+      "Jenelle van Heerden": "Photography"
+    }
+  },
+  "qwantani_dawn_puresky": {
+    "source": "https://polyhaven.com/a/qwantani_dawn_puresky",
+    "license": "CC0-1.0",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jarod Guest": "Processing"
+    }
+  },
+  "kloofendal_overcast_puresky": {
+    "source": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+    "license": "CC0-1.0",
+    "authors": {
+      "Greg Zaal": "All"
+    }
+  },
+  "qwantani_morning_puresky": {
+    "source": "https://polyhaven.com/a/qwantani_morning_puresky",
+    "license": "CC0-1.0",
+    "authors": {
+      "Jarod Guest": "All"
+    }
+  }
+}
